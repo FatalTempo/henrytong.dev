@@ -1,0 +1,1 @@
+export default function A({t,l}:{t:string,l:string}) {return <a href={l} target="_blank" rel="noopener noreferrer" className="text-[#3b83f6] hover:underline">{t}</a>}
