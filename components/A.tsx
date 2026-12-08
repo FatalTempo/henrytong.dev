@@ -1,1 +1,1 @@
-export default function A({t,l}:{t:string,l:string}) {return <a href={l} target="_blank" rel="noopener noreferrer" className="text-[#3b83f6] hover:underline">{t}</a>}
+export default function A({t,l,p=false}:{t:string,l:string,p?:boolean}) {return <a href={p?l:`https://${l}`} target="_blank" rel="noopener noreferrer" className="text-[#3b83f6] hover:underline">{t}</a>}

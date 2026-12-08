@@ -5,7 +5,7 @@ const BIG_TWO = BigInt(2);
 const SMALL_PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37].map(BigInt);
 const MILLER_RABIN_BASES = [2, 325, 9375, 28178, 450775, 9780504, 1795265022].map(BigInt);
 
-function gcdBigInt(a: bigint, b: bigint): bigint {
+function gcfBigInt(a: bigint, b: bigint): bigint {
   while (b !== BIG_ZERO) {
     [a, b] = [b, a % b];
   }
@@ -73,7 +73,7 @@ function pollardRho(n: bigint): bigint {
       x = (x * x + constant) % n;
       y = (y * y + constant) % n;
       y = (y * y + constant) % n;
-      divisor = gcdBigInt(x > y ? x - y : y - x, n);
+      divisor = gcfBigInt(x > y ? x - y : y - x, n);
       iterations++;
     }
 
@@ -138,7 +138,7 @@ export function gcfFromString(str: string): number {
   let result = +first.value[0];
   if (result === 1) return 1;
 
-  // Phase 1: Optimistic 32-bit Stein's Binary GCD
+  // Phase 1: Optimistic 32-bit Stein's Binary GCF
   if (result <= MAX_INT32) {
     for (const match of matches) {
       let b = +match[0];
