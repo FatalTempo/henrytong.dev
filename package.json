@@ -35,5 +35,8 @@
   "trustedDependencies": [
     "sharp",
     "unrs-resolver"
+  ],
+  "browserslist": [
+    "baseline widely available"
   ]
 }

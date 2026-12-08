@@ -3,7 +3,7 @@ import A from '@/components/A';
 
 export default function Home() {
   return (
-    <div className="p-4 text-black dark:text-white pt-10">
+    <main className="p-4 text-black dark:text-white pt-10">
       Hi I am Henry Tong, a CS student.<br/>
       <h1 className="text-xl font-bold">Links</h1>
       
@@ -21,7 +21,9 @@ export default function Home() {
 
       Yes I know my website is a lil ugly rn with no styling, but I will fix that later. I just wanted to get this up and running.<br/>
       I do have an idea of what I want my website to look like, but I am focused on projects instead.<br/>
-      I will be adding more content and features in the future, so stay tuned.
-    </div>
+      I will be adding more content and features in the future, so stay tuned.<br/><br/>
+
+      I swear it won&apos;t stay this black and white theme forever :sob:
+    </main>
   );
 }

@@ -10,7 +10,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <main className="p-4 text-black dark:text-white">
-      No projects here yet... but I do have ideas...<br/>
+      Some random, some not, most of them appear to me in the shower anyway.<br/>
+      Some fun, some useful, some just for learning<br/>
+      Like neal.fun... or random games... whatever comes to mind.<br/>
+      Or some just to learn new things, like a new language or framework to strengthen my skills.<br/>
+      Check out all of them anyway.<br/>
     </main>
   );
 }
